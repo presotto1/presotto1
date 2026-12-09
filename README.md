@@ -38,6 +38,4 @@ Bacharel em Administração (UNICV) e MBA em Logística e Supply Chain Managemen
 <details>
 <summary>Estatísticas do GitHub</summary>
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=presotto1&show_icons=true&hide_border=true&locale=pt-br)
 
-</details>
