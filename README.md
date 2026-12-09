@@ -35,7 +35,6 @@ Bacharel em Administração (UNICV) e MBA em Logística e Supply Chain Managemen
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/regispresotto/)
 
-<details>
-<summary>Estatísticas do GitHub</summary>
+
 
 
